@@ -1,0 +1,6 @@
+venv
+build
+dist
+app.spec
+__pycache__
+discordMultiscreen.spec
