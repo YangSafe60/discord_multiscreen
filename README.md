@@ -40,12 +40,12 @@ cd discord_multiscreen
 
 ### 3. Install dependencies
 ```bash
-pip install customtkinter opencv-python numpy pywin32 Pillow
+pip install -r requirements.txt
 ```
 
 ### 4. Run the application
 ```bash
-python main.py
+python DiscordMultiScreen.py
 ```
 
 ---
@@ -65,12 +65,9 @@ python main.py
 
 ```text
 DiscordMultiScreen/
-├── main.py              # Main Application (GUI & Logic)
-├── logo.ico             # Application Icon
+├── DiscordMultiScreen.py              # Main Application (GUI & Logic)
+├── icon.jpg             # Application Icon
 ├── README.md            # Documentation
-└── (Future Modules)
-    ├── capture_engine.py # Window capture logic
-    └── ui_components.py  # Custom UI elements
 ```
 
 ---
